@@ -1,0 +1,8 @@
+node_modules/
+out/
+video/frames/
+video/tmp/
+video/*.webm
+.DS_Store
+.env
+.env.*

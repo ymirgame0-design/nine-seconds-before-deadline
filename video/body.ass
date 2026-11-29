@@ -1,0 +1,113 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Mono,Source Code Pro,40,&H00F2EAED,&H00F2EAED,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: MonoDim,Source Code Pro,40,&H0095868E,&H0095868E,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: Kara,DejaVu Sans,34,&H0095868E,&H0095868E,&H00000000,&H00000000,0,0,0,0,100,100,6,0,1,0,0,5,0,0,0,1
+Style: Big,DejaVu Sans Bold,430,&H00F2EAED,&H00F2EAED,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: BigHot,DejaVu Sans Bold,430,&H006AF8C7,&H006AF8C7,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: Chyron,Source Code Pro,36,&H006AF8C7,&H006AF8C7,&H00000000,&H00000000,-1,0,0,0,100,100,2,0,1,0,0,5,0,0,0,1
+Style: Stamp,DejaVu Sans Bold,104,&H007F21D6,&H007F21D6,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: Small,Source Code Pro,34,&H00F2EAED,&H00F2EAED,&H00000000,&H00000000,-1,0,0,0,100,100,1,0,1,0,0,5,0,0,0,1
+Style: Code,Source Code Pro,74,&H00191419,&H00191419,&H00000000,&H00000000,-1,0,0,0,100,100,1,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:22.00,Kara,,0,0,0,,{\an5\pos(540,150)\fad(120,0)}MAKE.FUN BOUNTY  ·  CLOSES IN
+Dialogue: 2,0:00:00.00,0:00:22.00,Small,,0,0,0,,{\an5\pos(540,1032)\fad(160,0)}$100  ·  TOP 50 PAID  ·  48H WINDOW
+Dialogue: 3,0:00:00.00,0:00:01.00,Big,,0,0,0,,{\an5\pos(540,700)\fscx175\fscy175\t(0,110,\fscx100\fscy100)\fad(40,120)}9
+Dialogue: 3,0:00:01.00,0:00:02.00,Big,,0,0,0,,{\an5\pos(540,700)\fscx175\fscy175\t(0,110,\fscx100\fscy100)\fad(40,120)}8
+Dialogue: 3,0:00:02.00,0:00:03.00,Big,,0,0,0,,{\an5\pos(540,700)\fscx175\fscy175\t(0,110,\fscx100\fscy100)\fad(40,120)}7
+Dialogue: 3,0:00:03.00,0:00:04.00,Big,,0,0,0,,{\an5\pos(540,700)\fscx175\fscy175\t(0,110,\fscx100\fscy100)\fad(40,120)}6
+Dialogue: 3,0:00:04.00,0:00:05.00,Big,,0,0,0,,{\an5\pos(540,700)\fscx175\fscy175\t(0,110,\fscx100\fscy100)\fad(40,120)}5
+Dialogue: 3,0:00:05.00,0:00:06.00,Big,,0,0,0,,{\an5\pos(540,700)\fscx175\fscy175\t(0,110,\fscx100\fscy100)\fad(40,120)}4
+Dialogue: 3,0:00:06.00,0:00:07.00,Big,,0,0,0,,{\an5\pos(540,700)\fscx175\fscy175\t(0,110,\fscx100\fscy100)\fad(40,120)}3
+Dialogue: 3,0:00:07.00,0:00:08.00,Big,,0,0,0,,{\an5\pos(540,700)\fscx175\fscy175\t(0,110,\fscx100\fscy100)\fad(40,120)}2
+Dialogue: 3,0:00:08.00,0:00:09.00,Big,,0,0,0,,{\an5\pos(540,700)\fscx175\fscy175\t(0,110,\fscx100\fscy100)\fad(40,120)}1
+Dialogue: 3,0:00:09.00,0:00:10.00,BigHot,,0,0,0,,{\an5\pos(540,700)\fscx175\fscy175\t(0,110,\fscx100\fscy100)\fad(40,120)}0
+Dialogue: 2,0:00:00.00,0:00:09.45,Kara,,0,0,0,,{\an5\pos(540,950)\fad(120,0)}SECONDS  LEFT
+Dialogue: 4,0:00:00.32,0:00:00.84,Mono,,0,0,0,,{\an4\pos(168,1128)\fscx118\fscy118\t(0,90,\fscx100\fscy100)\fad(60,0)}#01  0xsardine.eth
+Dialogue: 5,0:00:00.32,0:00:00.84,Mono,,0,0,0,,{\an6\pos(916,1128)\fscx118\fscy118\t(0,90,\fscx100\fscy100)\fad(60,0)}9761
+Dialogue: 4,0:00:00.84,0:00:01.36,Mono,,0,0,0,,{\an4\pos(168,1128)}#01  0xsardine.eth
+Dialogue: 5,0:00:00.84,0:00:01.36,Mono,,0,0,0,,{\an6\pos(916,1128)}9799
+Dialogue: 4,0:00:01.36,0:00:09.62,Mono,,0,0,0,,{\an4\pos(168,1128)}#01  0xsardine.eth
+Dialogue: 5,0:00:01.36,0:00:09.62,Mono,,0,0,0,,{\an6\pos(916,1128)}9822
+Dialogue: 4,0:00:09.62,0:00:22.00,MonoDim,,0,0,0,,{\an4\pos(168,1128)}#01  0xsardine.eth
+Dialogue: 5,0:00:09.62,0:00:22.00,MonoDim,,0,0,0,,{\an6\pos(916,1128)}9822
+Dialogue: 5,0:00:00.72,0:00:01.24,Mono,,0,0,0,,{\an4\pos(168,1216)\fscx118\fscy118\t(0,90,\fscx100\fscy100)\fad(60,0)}#02  kur0mi.ghost
+Dialogue: 6,0:00:00.72,0:00:01.24,Mono,,0,0,0,,{\an6\pos(916,1216)\fscx118\fscy118\t(0,90,\fscx100\fscy100)\fad(60,0)}9633
+Dialogue: 5,0:00:01.24,0:00:01.76,Mono,,0,0,0,,{\an4\pos(168,1216)}#02  kur0mi.ghost
+Dialogue: 6,0:00:01.24,0:00:01.76,Mono,,0,0,0,,{\an6\pos(916,1216)}9675
+Dialogue: 5,0:00:01.76,0:00:09.62,Mono,,0,0,0,,{\an4\pos(168,1216)}#02  kur0mi.ghost
+Dialogue: 6,0:00:01.76,0:00:09.62,Mono,,0,0,0,,{\an6\pos(916,1216)}9701
+Dialogue: 5,0:00:09.62,0:00:22.00,MonoDim,,0,0,0,,{\an4\pos(168,1216)}#02  kur0mi.ghost
+Dialogue: 6,0:00:09.62,0:00:22.00,MonoDim,,0,0,0,,{\an6\pos(916,1216)}9701
+Dialogue: 6,0:00:01.12,0:00:01.64,Mono,,0,0,0,,{\an4\pos(168,1304)\fscx118\fscy118\t(0,90,\fscx100\fscy100)\fad(60,0)}#03  bee.mov
+Dialogue: 7,0:00:01.12,0:00:01.64,Mono,,0,0,0,,{\an6\pos(916,1304)\fscx118\fscy118\t(0,90,\fscx100\fscy100)\fad(60,0)}9513
+Dialogue: 6,0:00:01.64,0:00:02.16,Mono,,0,0,0,,{\an4\pos(168,1304)}#03  bee.mov
+Dialogue: 7,0:00:01.64,0:00:02.16,Mono,,0,0,0,,{\an6\pos(916,1304)}9559
+Dialogue: 6,0:00:02.16,0:00:09.62,Mono,,0,0,0,,{\an4\pos(168,1304)}#03  bee.mov
+Dialogue: 7,0:00:02.16,0:00:09.62,Mono,,0,0,0,,{\an6\pos(916,1304)}9588
+Dialogue: 6,0:00:09.62,0:00:22.00,MonoDim,,0,0,0,,{\an4\pos(168,1304)}#03  bee.mov
+Dialogue: 7,0:00:09.62,0:00:22.00,MonoDim,,0,0,0,,{\an6\pos(916,1304)}9588
+Dialogue: 7,0:00:01.52,0:00:02.04,Mono,,0,0,0,,{\an4\pos(168,1392)\fscx118\fscy118\t(0,90,\fscx100\fscy100)\fad(60,0)}#04  n0va.vhs
+Dialogue: 8,0:00:01.52,0:00:02.04,Mono,,0,0,0,,{\an6\pos(916,1392)\fscx118\fscy118\t(0,90,\fscx100\fscy100)\fad(60,0)}9320
+Dialogue: 7,0:00:02.04,0:00:02.56,Mono,,0,0,0,,{\an4\pos(168,1392)}#04  n0va.vhs
+Dialogue: 8,0:00:02.04,0:00:02.56,Mono,,0,0,0,,{\an6\pos(916,1392)}9370
+Dialogue: 7,0:00:02.56,0:00:09.62,Mono,,0,0,0,,{\an4\pos(168,1392)}#04  n0va.vhs
+Dialogue: 8,0:00:02.56,0:00:09.62,Mono,,0,0,0,,{\an6\pos(916,1392)}9402
+Dialogue: 7,0:00:09.62,0:00:22.00,MonoDim,,0,0,0,,{\an4\pos(168,1392)}#04  n0va.vhs
+Dialogue: 8,0:00:09.62,0:00:22.00,MonoDim,,0,0,0,,{\an6\pos(916,1392)}9402
+Dialogue: 8,0:00:01.92,0:00:02.44,Mono,,0,0,0,,{\an4\pos(168,1480)\fscx118\fscy118\t(0,90,\fscx100\fscy100)\fad(60,0)}#05  pilcrow
+Dialogue: 9,0:00:01.92,0:00:02.44,Mono,,0,0,0,,{\an6\pos(916,1480)\fscx118\fscy118\t(0,90,\fscx100\fscy100)\fad(60,0)}9221
+Dialogue: 8,0:00:02.44,0:00:02.96,Mono,,0,0,0,,{\an4\pos(168,1480)}#05  pilcrow
+Dialogue: 9,0:00:02.44,0:00:02.96,Mono,,0,0,0,,{\an6\pos(916,1480)}9275
+Dialogue: 8,0:00:02.96,0:00:09.62,Mono,,0,0,0,,{\an4\pos(168,1480)}#05  pilcrow
+Dialogue: 9,0:00:02.96,0:00:09.62,Mono,,0,0,0,,{\an6\pos(916,1480)}9310
+Dialogue: 8,0:00:09.62,0:00:22.00,MonoDim,,0,0,0,,{\an4\pos(168,1480)}#05  pilcrow
+Dialogue: 9,0:00:09.62,0:00:22.00,MonoDim,,0,0,0,,{\an6\pos(916,1480)}9310
+Dialogue: 9,0:00:02.32,0:00:02.84,Mono,,0,0,0,,{\an4\pos(168,1568)\fscx118\fscy118\t(0,90,\fscx100\fscy100)\fad(60,0)}#06  dusk.exe
+Dialogue: 10,0:00:02.32,0:00:02.84,Mono,,0,0,0,,{\an6\pos(916,1568)\fscx118\fscy118\t(0,90,\fscx100\fscy100)\fad(60,0)}9159
+Dialogue: 9,0:00:02.84,0:00:03.36,Mono,,0,0,0,,{\an4\pos(168,1568)}#06  dusk.exe
+Dialogue: 10,0:00:02.84,0:00:03.36,Mono,,0,0,0,,{\an6\pos(916,1568)}9217
+Dialogue: 9,0:00:03.36,0:00:09.62,Mono,,0,0,0,,{\an4\pos(168,1568)}#06  dusk.exe
+Dialogue: 10,0:00:03.36,0:00:09.62,Mono,,0,0,0,,{\an6\pos(916,1568)}9255
+Dialogue: 9,0:00:09.62,0:00:22.00,MonoDim,,0,0,0,,{\an4\pos(168,1568)}#06  dusk.exe
+Dialogue: 10,0:00:09.62,0:00:22.00,MonoDim,,0,0,0,,{\an6\pos(916,1568)}9255
+Dialogue: 10,0:00:02.72,0:00:03.24,Mono,,0,0,0,,{\an4\pos(168,1656)\fscx118\fscy118\t(0,90,\fscx100\fscy100)\fad(60,0)}#07  m1ntcake
+Dialogue: 11,0:00:02.72,0:00:03.24,Mono,,0,0,0,,{\an6\pos(916,1656)\fscx118\fscy118\t(0,90,\fscx100\fscy100)\fad(60,0)}9077
+Dialogue: 10,0:00:03.24,0:00:03.76,Mono,,0,0,0,,{\an4\pos(168,1656)}#07  m1ntcake
+Dialogue: 11,0:00:03.24,0:00:03.76,Mono,,0,0,0,,{\an6\pos(916,1656)}9139
+Dialogue: 10,0:00:03.76,0:00:09.62,Mono,,0,0,0,,{\an4\pos(168,1656)}#07  m1ntcake
+Dialogue: 11,0:00:03.76,0:00:09.62,Mono,,0,0,0,,{\an6\pos(916,1656)}9180
+Dialogue: 10,0:00:09.62,0:00:22.00,MonoDim,,0,0,0,,{\an4\pos(168,1656)}#07  m1ntcake
+Dialogue: 11,0:00:09.62,0:00:22.00,MonoDim,,0,0,0,,{\an6\pos(916,1656)}9180
+Dialogue: 11,0:00:03.12,0:00:03.64,Mono,,0,0,0,,{\an4\pos(168,1744)\fscx118\fscy118\t(0,90,\fscx100\fscy100)\fad(60,0)}#08  slab.city
+Dialogue: 12,0:00:03.12,0:00:03.64,Mono,,0,0,0,,{\an6\pos(916,1744)\fscx118\fscy118\t(0,90,\fscx100\fscy100)\fad(60,0)}8937
+Dialogue: 11,0:00:03.64,0:00:04.16,Mono,,0,0,0,,{\an4\pos(168,1744)}#08  slab.city
+Dialogue: 12,0:00:03.64,0:00:04.16,Mono,,0,0,0,,{\an6\pos(916,1744)}9003
+Dialogue: 11,0:00:04.16,0:00:09.62,Mono,,0,0,0,,{\an4\pos(168,1744)}#08  slab.city
+Dialogue: 12,0:00:04.16,0:00:09.62,Mono,,0,0,0,,{\an6\pos(916,1744)}9047
+Dialogue: 11,0:00:09.62,0:00:22.00,MonoDim,,0,0,0,,{\an4\pos(168,1744)}#08  slab.city
+Dialogue: 12,0:00:09.62,0:00:22.00,MonoDim,,0,0,0,,{\an6\pos(916,1744)}9047
+Dialogue: 12,0:00:03.52,0:00:04.04,Mono,,0,0,0,,{\an4\pos(168,1832)\fscx118\fscy118\t(0,90,\fscx100\fscy100)\fad(60,0)}#09  tapehiss
+Dialogue: 13,0:00:03.52,0:00:04.04,Mono,,0,0,0,,{\an6\pos(916,1832)\fscx118\fscy118\t(0,90,\fscx100\fscy100)\fad(60,0)}8854
+Dialogue: 12,0:00:04.04,0:00:04.56,Mono,,0,0,0,,{\an4\pos(168,1832)}#09  tapehiss
+Dialogue: 13,0:00:04.04,0:00:04.56,Mono,,0,0,0,,{\an6\pos(916,1832)}8924
+Dialogue: 12,0:00:04.56,0:00:09.62,Mono,,0,0,0,,{\an4\pos(168,1832)}#09  tapehiss
+Dialogue: 13,0:00:04.56,0:00:09.62,Mono,,0,0,0,,{\an6\pos(916,1832)}8971
+Dialogue: 12,0:00:09.62,0:00:22.00,MonoDim,,0,0,0,,{\an4\pos(168,1832)}#09  tapehiss
+Dialogue: 13,0:00:09.62,0:00:22.00,MonoDim,,0,0,0,,{\an6\pos(916,1832)}8971
+Dialogue: 6,0:00:10.05,0:00:13.40,Stamp,,0,0,0,,{\an5\pos(540,700)\fscx220\fscy220\t(0,120,\fscx100\fscy100)\fad(60,280)}LOCKED
+Dialogue: 6,0:00:10.70,0:00:12.70,Small,,0,0,0,,{\an5\pos(540,812)\fad(180,150)}BOARD SEALED  ·  NO MORE ROWS
+Dialogue: 7,0:00:12.75,0:00:19.60,Stamp,,0,0,0,,{\an5\pos(540,646)\fscx240\fscy240\t(0,130,\fscx100\fscy100)\fad(50,0)}#114
+Dialogue: 7,0:00:12.95,0:00:19.60,Chyron,,0,0,0,,{\an5\pos(540,766)\fad(140,0)}LAST ENTRY LANDED
+Dialogue: 7,0:00:13.45,0:00:19.60,Small,,0,0,0,,{\an5\pos(540,840)\fad(160,0)}00.4s LEFT ON THE CLOCK
+Dialogue: 7,0:00:14.10,0:00:19.60,Kara,,0,0,0,,{\an5\pos(540,906)\fad(160,0)}IT COUNTED.  BARELY.

@@ -1,0 +1,23 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Mono,Source Code Pro,40,&H00F2EAED,&H00F2EAED,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: MonoDim,Source Code Pro,40,&H0095868E,&H0095868E,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: Kara,DejaVu Sans,34,&H0095868E,&H0095868E,&H00000000,&H00000000,0,0,0,0,100,100,6,0,1,0,0,5,0,0,0,1
+Style: Big,DejaVu Sans Bold,430,&H00F2EAED,&H00F2EAED,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: BigHot,DejaVu Sans Bold,430,&H006AF8C7,&H006AF8C7,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: Chyron,Source Code Pro,36,&H006AF8C7,&H006AF8C7,&H00000000,&H00000000,-1,0,0,0,100,100,2,0,1,0,0,5,0,0,0,1
+Style: Stamp,DejaVu Sans Bold,104,&H007F21D6,&H007F21D6,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: Small,Source Code Pro,34,&H00F2EAED,&H00F2EAED,&H00000000,&H00000000,-1,0,0,0,100,100,1,0,1,0,0,5,0,0,0,1
+Style: Code,Source Code Pro,74,&H00191419,&H00191419,&H00000000,&H00000000,-1,0,0,0,100,100,1,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 9,0:00:00.25,0:00:02.50,Code,,0,0,0,,{\an4\pos(202,1272)\fad(90,0)}emrdb9kb
